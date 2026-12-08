@@ -1,4 +1,4 @@
-# Hi, I'm Liviu Iorga 👋
+# Hi, I'm Liviu 👋
 
 <img src="assets/portrait.png" alt="Liviu Iorga at his desk" width="230" align="right" />
 
@@ -9,7 +9,7 @@ I'm an iOS developer and ML engineer: I design, build and ship apps on my own, a
 - 📱 **6 apps live on the App Store** since May 2026
 - 🧠 On-device ML (Core ML, Metal) and LLM features in production, not demos
 - 🎓 MSc in Machine Learning, Robotics & Control (in progress), BEng in Automatic Control & Applied Informatics
-- 👨‍🏫 About a year teaching computer science, so I explain trade-offs clearly
+- 👨‍🏫 A full year teaching computer science, so I explain trade-offs clearly
 - 📍 Iași, Romania (EET), open to remote work and relocation
 
 > **Available now** for full-time mobile and AI roles, and freelance work.
