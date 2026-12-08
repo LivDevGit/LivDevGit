@@ -1,6 +1,6 @@
 # Hi, I'm Liviu Iorga 👋
 
-<img src="assets/portrait.webp" alt="Liviu Iorga at his desk" width="230" align="right" />
+<img src="assets/portrait.png" alt="Liviu Iorga at his desk" width="230" align="right" />
 
 **I build native iOS apps with AI inside.**
 
